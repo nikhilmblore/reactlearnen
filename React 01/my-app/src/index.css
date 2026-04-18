@@ -1,0 +1,61 @@
+*{
+    box-sizing: border-box;
+}
+
+body{
+    margin :0;
+    background-color: #234a75;
+}
+
+header{
+    height: 90px;
+    background-color: #0d2949;
+    padding: 30px 25px;
+}
+
+nav{
+    display: flex;
+    align-items: center;
+    height:100%;
+    justify-content: center;
+}
+
+nav > img{
+    width: 40px;
+    margin-right: 7px;
+}
+
+nav > span{
+    color:rgb(166, 235, 212);
+    font-weight: 700;
+    font-size: 1.4rem;
+}
+
+/* Main Content CSS - START*/
+main{
+    display:flex;
+    padding: 2rem;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    background-image: url(./assets/react.svg);
+    background-repeat: no-repeat;
+    background-position: right;
+    
+}
+
+main > ul{
+    margin:0;
+    padding:0;
+}
+
+.factlist > li{
+    color:aqua;
+    line-height: 1.5rem;
+}
+
+.factlist > li::marker{
+    color:rgb(10, 34, 34);
+}
+/* Main Content CSS - END */
